@@ -136,3 +136,34 @@ Leitura:
 
 - Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
 
+Semana 5 - Aulas 12 e 13 - 9/Out/2018
+====================================
+
+- _Custom Attributes_ (recapitulação) 
+  - Papel dos _custom attributes_ como forma de expressão de intenções
+  - Definição de novos atributos:
+    - Parâmetros de atributos com e sem nome
+    - Persistência dos _custom attributes_ na metadata
+  - `AttributeUsageAttribute` => restrição sobre o `target` e `AllowMultiple`
+  - Comparação entre _custom attibutes_ e anotações Java
+  - Inspeção de _custom attributes_ em tempo de execução
+  - `IsDefined()`, `GetCustomAttribute()` e `GetCustomAttributes()`
+- Campos `readonly` e `const`
+- `struct` `enum`
+- `initobj` e `newobj` (introdução)
+
+Leitura:
+
+- Essential .NET: Secs. 3.1 Type Fundamentals, 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility, 5.1 Objects and Values, 5.2 Vars, Args and Fields
+
+Semana 5 - Aula 14 - 12/Out/2018
+====================================
+
+- `initobj` e `newobj` (conclusão)
+- Passagem de parâmetros por referência `ref` e `out`
+  - Exemplo de método que realiza a troca de duas _strings_
+- **T.P.C.** - Resolver exercício 7 no Wiki **Exercícios**
+
+Leitura:
+
+- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields
