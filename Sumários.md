@@ -167,3 +167,25 @@ Semana 5 - Aula 14 - 12/Out/2018
 Leitura:
 
 - Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields
+
+Semana 6 - Aulas 15 e 16 - 16/Out/2018
+====================================
+
+- Aula Prática: Esclarecimento de dúvidas do 1.º Trabalho
+
+Semana 6 - Aula 17 - 19/Out/2018
+====================================
+
+- Passagem de parâmetros por referência `ref` e `out`
+  - Detalhe das operações `ldind.ref` e `stind.ref`
+- _box_ e _unbox_
+  - Exemplo com tipo valor implementando métodos de instância
+  - Inexistência de compatibilidade binária entre dois tipos valor definidos pelo utilizador (`struct`)
+  - Detalhe das operações `box` e `unbox.any`
+  - Exemplo de como afetar versão _boxed_ localizada no _heap_ usando método de interface
+- **T.P.C.** - Resolver exercício 8 no Wiki **Exercícios**
+
+Leitura:
+
+- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
+
