@@ -189,3 +189,20 @@ Leitura:
 
 - Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
 
+Semana 7 - Aulas 18 e 19 - 23/Out/2018
+======================================
+
+- Aula Prática: Esclarecimento de dúvidas do 1.º Trabalho
+
+Semana 7 - Aula 20 - 26/Out/2018
+======================================
+
+- `Equals` vs `ReferenceEquals`
+  Análise de diferentes formas de implementar o método `Equals` e seus problemas na presença de classes derivadas.
+- Implementação de igualdade em objetos e valores
+  - Método `Equals` em `System.ValueType`
+  - Cuidados a ter na redefinição do método `Equals`
+
+Leitura:
+
+- Essential .NET: Secs. 5.2 Vars, Args and Fields, 5.3 Equivalence vs Identity, 5.4 Boxing
