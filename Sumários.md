@@ -206,3 +206,25 @@ Semana 7 - Aula 20 - 26/Out/2018
 Leitura:
 
 - Essential .NET: Secs. 5.2 Vars, Args and Fields, 5.3 Equivalence vs Identity, 5.4 Boxing
+
+Semana 8 - Aula 21-22 - 30/Out/2018
+======================================
+
+- Avaliação do Primeiro Trabalho
+
+Semana 8 - Aula 23 - 2/Nov/2018
+======================================
+
+- Cuidados a ter na redefinição do método `GetHashCode`
+- Modelo de objectos de `System.Reflection.Emit`: `AssemblyBuilder`, `ModuleBuilder`, `TypeBuilder`, `MethodBuidler` e `ILGenerator`
+
+Leitura:
+- Ligações sobre os métodos `Equals` e `GetHashCode`:
+  - [https://stackoverflow.com/questions/5443136/are-two-java-objects-with-same-hashcodes-not-necessarily-equal](https://stackoverflow.com/questions/5443136/are-two-java-objects-with-same-hashcodes-not-necessarily-equal)
+  - [https://docs.oracle.com/javase/tutorial/java/IandI/objectclass.html](https://docs.oracle.com/javase/tutorial/java/IandI/objectclass.html)
+  - [https://stackoverflow.com/questions/7425142/what-is-hashcode-used-for-is-it-unique](https://stackoverflow.com/questions/7425142/what-is-hashcode-used-for-is-it-unique)
+  - [https://stackoverflow.com/questions/263400/what-is-the-best-algorithm-for-an-overridden-system-object-gethashcode](https://stackoverflow.com/questions/263400/what-is-the-best-algorithm-for-an-overridden-system-object-gethashcode)
+  - [https://stackoverflow.com/questions/9009760/implementing-gethashcode-correctly](https://stackoverflow.com/questions/9009760/implementing-gethashcode-correctly)
+  - [https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode](https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode)
+  - [https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key](https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key)
+- MSDN (`System.Reflection.Emit`)
