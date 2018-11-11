@@ -228,3 +228,32 @@ Leitura:
   - [https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode](https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode)
   - [https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key](https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key)
 - MSDN (`System.Reflection.Emit`)
+
+Semana 9 - Aula 24-25 - 6/Nov/2018
+======================================
+
+- Recapitulação da aula anterior
+  - Modelo de objectos de `System.Reflection.Emit`: `AssemblyBuilder`, `ModuleBuilder`, `TypeBuilder`, `MethodBuidler` e `ILGenerator`
+- Implementação de um _logger_ usando emissão de código IL
+- Realização de testes de desempenho: classe `NBench`
+- Considerações a ter nos testes de desempenho
+
+Leitura:
+
+- MSDN (`System.Reflection.Emit`)
+
+Semana 9 - Aula 26 - 9/Nov/2018
+======================================
+
+- Compilação JIT, tabela de métodos e _stubs_
+  - Tipo `System.Object` - métodos de instância virtuais (`ToString`, `Equals`, `GetHashCode` e `Finalize`) e não virtuais (`GetType`)
+  - Tabela de métodos e `CORINFO_CLASS_STRUCT`
+  - Convenções de chamada e formas de passagem de parâmetros numa arquitectura IA32: em registos ou no _stack_
+  - Evidenciar o `this` como o 1.º argumento passado a um método de instância
+  - Detalhe do código _assembly_ gerado para despacho estático (endereço do método) e despacho dinâmico (baseado em _offset_ do método)
+  - Métodos de instância requerem uma referência para a instância chamada - _target_;
+
+Leitura:
+
+- MSDN (`System.Reflection.Emit`)
+- Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilation
