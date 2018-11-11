@@ -237,6 +237,7 @@ Semana 9 - Aula 24-25 - 6/Nov/2018
 - Implementação de um _logger_ usando emissão de código IL
 - Realização de testes de desempenho: classe `NBench`
 - Considerações a ter nos testes de desempenho
+- Breve introdução à manipulação de _delegates_
 
 Leitura:
 
