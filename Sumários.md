@@ -258,3 +258,22 @@ Leitura:
 
 - MSDN (`System.Reflection.Emit`)
 - Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilation
+
+Semana 10 - Aula 27 e 28 - 13/Nov/2018
+======================================
+
+- Aula Prática: Esclarecimento de dúvidas do 2.º Trabalho
+
+Semana 10 - Aula 29 - 16/Nov/2018
+======================================
+
+- Instruções `call` (despacho estático) e `callvirt` (despacho dinâmico); exemplos
+- Demonstração da chamada a um método da base virtual com a instrução `callvirt`, resultando num ciclo infinito.
+- Exercícios: 
+  - Escrever código IL de criação de instância e invocação de método (`new C().M();` e `C c = new C(); c.M();`)
+  - Escrever código IL de invocação de construtor de classe base
+
+Leitura:
+
+- Compilação JIT, tabela de métodos e stubs - D. Box Sec. 6.1 JIT Compilation
+- Despacho estático vs Dinâmico (`call` e `callvirt` (validação do target)) - D. Box Sec. 6.2 Method Invocation
