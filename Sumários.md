@@ -311,3 +311,35 @@ Semana 12 - Aula 35 - 27/Nov/2018
 
 Leitura:
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 13 Interfaces
+
+Semana 13 - Aula 36 e 37 - 4/Dez/2018
+======================================
+
+- _Explicit Interface Method Implementation_ (EIMI); Exemplos
+- Introdução ao _delegates_
+  - Ponteiros para função em C/C++
+  - Objetos-função em C++
+  - _Delegates_ em C#
+- Associação de métodos a delegates
+  - Métodos estáticos e de instância
+- Cadeia de _delegates_ (_delegate chain_); operadores `+`, `+=` e `-=`
+  - Métodos `public static Delegate Combine(Delegate a, Delegate b)` e `public static Delegate Remove(Delegate a, Delegate b)`
+  - Processamento da cadeia de _delegates_ usando `GetInvocationList()`
+- Análise do código IL gerado quando se associa um método estático/instância e se invoca o respetivo _delegate_
+
+Leitura:
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 13 Interfaces
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+
+Semana 13 - Aula 38 - 7/Dez/2018
+======================================
+
+- Continuação do estudo dos delegates
+  - Representação de _delegates_ em memória; resultado da operação `Combine`
+  - Processamento da cadeia de _delegates_ usando `GetInvocationList()`
+- _Delegates_ anónimos e _lambda functions_
+  - análise informal do código gerado quando se usa um _delegate_ anónimo dentro dum método estático
+
+Leitura:
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+
