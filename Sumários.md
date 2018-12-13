@@ -343,3 +343,40 @@ Semana 13 - Aula 38 - 7/Dez/2018
 Leitura:
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
 
+Semana 14 - Aulas 39 e 40 - 10/Dez/2018
+=======================================
+
+- Continuação do estudo dos delegates
+  - _Delegates_ anónimos e _lambda functions_
+    - análise do código gerado quando se usa um _delegate_ anónimo dentro dum método estático
+    - análise do código gerado quando se usa um _delegate_ anónimo dentro de métodos estáticos e de instância; captura de contexto
+  - Co-variância e contra-variância de _delegates_
+- Introdução ao estudo dos Genéricos
+  - _Open_ e _closed types_
+  - tipos e métodos genéricos
+  - _Delegates_ genéricos
+  - constrangimentos usando cláusula `where`
+
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
+
+Semana 14 - Aula 41 - 14/Dez/2018
+=======================================
+
+- Continuação do estudo dos Genéricos:
+  - Implementação de genéricos na CIL
+  - Tipos anuláveis (_nullable value types_); exemplos
+  - Exercícios com genéricos: `PrintValuesUnder10`, `PrintValuesUnderLimit`; exercícios com _delegates_ genéricos `(TOut Converter<TIn, TOut>(TIn i, TOut, o)`, `void Predicate<T>(T t)`)
+  - Comparação de implementação de genéricos C# vs. Genéricos Java vs. _templates_ C++
+  - Implementação de objeto enumerável genérico; implementação das interfaces `IEnumerable<T>` e `IEnumerator<T>`; Tradução para IL do código `foreach` sobre um enumerável
+  - Interface `IDisposable`; libertação de recursos nativos (_unmanaged_), como _file handles_ e _BD handles_ usando `IDisposable.Dispose()`, e libertação de recursos _managed_, como memória dos objetos pelo _Garbage Collector_
+  - Primitiva `using`;
+
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
+- [http://mattwarren.org/2017/05/08/Arrays-and-the-CLR-a-Very-Special-Relationship/](http://mattwarren.org/2017/05/08/Arrays-and-the-CLR-a-Very-Special-Relationship/) 
+- [https://stackoverflow.com/questions/5968708/why-array-implements-ilist#](https://stackoverflow.com/questions/5968708/why-array-implements-ilist#) 
+- [https://stackoverflow.com/questions/4482557/what-interfaces-do-all-arrays-implement-in-c](https://stackoverflow.com/questions/4482557/what-interfaces-do-all-arrays-implement-in-c) 
