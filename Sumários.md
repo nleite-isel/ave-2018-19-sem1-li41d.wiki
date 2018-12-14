@@ -368,8 +368,6 @@ Semana 14 - Aula 41 - 14/Dez/2018
 - Continuação do estudo dos Genéricos:
   - Implementação de genéricos na CIL
   - Tipos anuláveis (_nullable value types_); exemplos
-  - Exercícios com genéricos: `PrintValuesUnder10`, `PrintValuesUnderLimit`; exercícios com _delegates_ genéricos `(TOut Converter<TIn, TOut>(TIn i, TOut, o)`, `void Predicate<T>(T t)`)
-  - Comparação de implementação de genéricos C# vs. Genéricos Java vs. _templates_ C++
   - Implementação de objeto enumerável genérico; implementação das interfaces `IEnumerable<T>` e `IEnumerator<T>`; Tradução para IL do código `foreach` sobre um enumerável
   - Interface `IDisposable`; libertação de recursos nativos (_unmanaged_), como _file handles_ e _BD handles_ usando `IDisposable.Dispose()`, e libertação de recursos _managed_, como memória dos objetos pelo _Garbage Collector_
   - Primitiva `using`;
