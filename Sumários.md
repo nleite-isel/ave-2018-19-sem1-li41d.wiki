@@ -389,7 +389,6 @@ Semana 15 - Aulas 42 e 43 - 18/Dez/2018
   - Exercícios com genéricos: `PrintValuesUnder10`, `PrintValuesUnderLimit`; exercícios com _delegates_ genéricos `(TOut Converter<TIn, TOut>(TIn i, TOut, o)`, `void Predicate<T>(T t)`)
   - Comparação de implementação de genéricos C# vs. Genéricos Java vs. _templates_ C++
 - Iteradores _eager_ e _lazy_; keyword `yield`
-
 - 2ª parte da aula:
   - Aula Prática: Apoio ao desenvolvimento do 3.º Trabalho
 
